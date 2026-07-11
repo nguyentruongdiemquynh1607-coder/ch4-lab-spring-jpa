@@ -1,6 +1,7 @@
 CÂU TRẢ LỜI CÂU HỎI ÔN TẬP VÀ CỦNG CỐ KẾT QUẢ
 
 1. Phân biệt JDBC và ORM (Liệt kê 3 hạn chế cốt lõi của JDBC)
+
 Hạn chế 1: Viết code thủ công quá nhiều: JDBC bắt buộc phải viết đi viết lại các khối lệnh mở,đóng kết nối (`Connection`, `PreparedStatement`, `ResultSet`) trong khối lệnh try-catch rất rườm rà. ORM sẽ đóng gói toàn bộ và tự động xử lý ngầm.
 
 Hạn chế 2: Khó khăn khi ánh xạ dữ liệu (Object Mapping): JDBC bắt người lập trình phải dùng các hàm `result.getString("column_name")`, `result.getLong("id")` để gán thủ công từng thuộc tính vào đối tượng Java. ORM sẽ tự động ánh xạ trực tiếp các dòng dữ liệu thành Object Java chỉ qua các Annotation. 
